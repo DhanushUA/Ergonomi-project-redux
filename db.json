@@ -7,7 +7,7 @@
       "category": "chairs",
       "price": 12999,
       "description": "A comfortable ergonomic chair designed for long working hours.",
-      "image": "/public/images/chairs.png",
+      "image": "/images/chairs.png",
       "rating": 4.5,
       "stock": 12
     },
@@ -17,7 +17,7 @@
       "category": "desks",
       "price": 18999,
       "description": "A minimalist desk that brings simplicity and function to your workspace.",
-      "image": "/public/images/desks.jpg",
+      "image": "/images/desks.jpg",
       "rating": 4.7,
       "stock": 8
     },
@@ -27,7 +27,7 @@
       "category": "lighting",
       "price": 3499,
       "description": "A modern lamp that provides comfortable lighting for focused work.",
-      "image": "/public/images/lamp.png",
+      "image": "/images/lamp.png",
       "rating": 4.3,
       "stock": 15
     },
@@ -37,7 +37,7 @@
       "category": "accessories",
       "price": 1499,
       "description": "Keep your workspace clean and organized with this practical accessory.",
-      "image": "/public/images/accessories.jpg",
+      "image": "/images/accessories.jpg",
       "rating": 4.2,
       "stock": 20
     }

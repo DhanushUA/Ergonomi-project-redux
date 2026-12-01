@@ -15,7 +15,7 @@ function HeroSection() {
           {/* Main Large Image */}
           <div className="hero-main-image">
             <img
-              src="/public/images/hero-main.jpg"
+              src="/images/hero-main.jpg"
               alt="Minimal Scandinavian workspace"
             />
           </div>
@@ -23,7 +23,7 @@ function HeroSection() {
           {/* Small Overlapping Image */}
           <div className="hero-small-image">
             <img
-              src="/public/images/hero-detail.jpg"
+              src="/images/hero-detail.jpg"
               alt="Modern workspace furniture"
             />
           </div>
