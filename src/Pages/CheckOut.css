@@ -1,0 +1,149 @@
+
+.checkout-page {
+  padding-top: 55px;
+  padding-bottom: 90px;
+}
+
+.checkout-heading {
+  text-align: center;
+  padding: 40px 0 55px;
+}
+
+.checkout-heading p {
+  color: #9AA6B2;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.checkout-heading h1 {
+  color: #263238;
+  font-size: 38px;
+  font-weight: 500;
+  margin: 15px 0;
+}
+
+.checkout-heading span {
+  color: #64748B;
+  font-size: 14px;
+}
+
+.checkout-form {
+  padding: 30px;
+  border: 1px solid #BCCCDC;
+}
+
+.checkout-form h3,
+.checkout-summary h3 {
+  color: #263238;
+  font-size: 21px;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+
+.checkout-field {
+  margin-bottom: 22px;
+}
+
+.checkout-field label {
+  display: block;
+  color: #263238;
+  font-size: 12px;
+  margin-bottom: 9px;
+}
+
+.checkout-field input,
+.checkout-field textarea {
+  width: 100%;
+  border: 1px solid #BCCCDC;
+  padding: 13px;
+  color: #263238;
+  font-size: 13px;
+  outline: none;
+  background: white;
+}
+
+.checkout-field input:focus,
+.checkout-field textarea:focus {
+  border-color: #9AA6B2;
+}
+
+.checkout-field input::placeholder,
+.checkout-field textarea::placeholder {
+  color: #9AA6B2;
+}
+
+.place-order-btn {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  background: #263238;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.place-order-btn:hover {
+  background: #455A64;
+}
+
+.checkout-summary {
+  background: #F8FAFC;
+  padding: 30px;
+}
+
+.checkout-item,
+.checkout-total,
+.checkout-grand-total {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: #64748B;
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.checkout-total {
+  border-top: 1px solid #BCCCDC;
+  padding-top: 18px;
+}
+
+.checkout-grand-total {
+  border-top: 1px solid #BCCCDC;
+  padding-top: 20px;
+  color: #263238;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.checkout-summary > p {
+  text-align: center;
+  color: #9AA6B2;
+  font-size: 11px;
+  margin-top: 25px;
+}
+
+.back-to-cart {
+  display: inline-block;
+  color: #64748B;
+  font-size: 12px;
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+@media (max-width: 991px) {
+  .checkout-summary {
+    margin-top: 35px;
+  }
+}
+
+@media (max-width: 576px) {
+  .checkout-heading h1 {
+    font-size: 29px;
+  }
+
+  .checkout-form,
+  .checkout-summary {
+    padding: 20px;
+  }
+}

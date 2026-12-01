@@ -1,0 +1,92 @@
+
+.success-page {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.success-container {
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+}
+
+.success-icon {
+  width: 75px;
+  height: 75px;
+  border: 1px solid #BCCCDC;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 30px;
+  color: #263238;
+  font-size: 35px;
+}
+
+.success-label {
+  color: #9AA6B2;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.success-container h1 {
+  color: #263238;
+  font-size: 45px;
+  font-weight: 500;
+  margin: 20px 0;
+}
+
+.success-container h3 {
+  color: #263238;
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.success-description {
+  color: #64748B;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 20px 0 30px;
+}
+
+.success-details {
+  background: #F8FAFC;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.success-details p {
+  color: #9AA6B2;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.success-details h5 {
+  color: #263238;
+  font-size: 15px;
+}
+
+.success-btn {
+  display: block;
+  background: #263238;
+  color: white;
+  text-decoration: none;
+  padding: 15px;
+  font-size: 13px;
+}
+
+.success-btn:hover {
+  background: #455A64;
+  color: white;
+}
+
+.success-home {
+  display: inline-block;
+  color: #64748B;
+  text-decoration: none;
+  font-size: 12px;
+  margin-top: 20px;
+}

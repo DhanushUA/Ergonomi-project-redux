@@ -1,0 +1,67 @@
+
+.main-header {
+  background-color: #F8FAFC;
+  padding: 25px 0;
+  border-bottom: 1px solid #D9EAFD;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand-name {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #263238;
+  text-decoration: none;
+}
+
+.brand-name span {
+  color: #9AA6B2;
+}
+
+.header-navigation {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.header-navigation a {
+  color: #263238;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.header-navigation a:hover {
+  color: #9AA6B2;
+}
+
+.header-navigation .cart-button {
+  border: 1px solid #BCCCDC;
+  border-radius: 25px;
+  padding: 9px 22px;
+}
+
+.header-navigation .cart-button:hover {
+  background-color: #D9EAFD;
+  color: #263238;
+}
+
+@media (max-width: 576px) {
+  .header-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .header-navigation {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
